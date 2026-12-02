@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T15:35:20.400Z",
+  "generatedAt": "2026-12-02T15:00:13.157Z",
   "puller": "v2 (day by day, Saturdays skipped, completeness by weekday count)",
   "resolved": {
     "from": "2021-07-01T00:00:00.000Z",
-    "to": "2026-12-01T15:35:20.400Z"
+    "to": "2026-12-02T15:00:13.157Z"
   },
   "timeframe": "m1",
   "volumes": true,
@@ -27,7 +27,7 @@
       "last": "2026-11-23T12:05:00Z",
       "errors": [
         "2026-11:2026-11-23:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/XAU-USD/BID/2026/11/23; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available.",
-        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/XAU-USD/BID?from=1796083200000; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
+        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/XAU-USD/BID/2026/12/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
       ]
     },
     "usa30idxusd": {
@@ -47,7 +47,7 @@
       "last": "2026-11-23T12:06:00Z",
       "errors": [
         "2026-11:2026-11-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USA30.IDX-USD/BID/2026/11/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available.",
-        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USA30.IDX-USD/BID?from=1796083200000; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
+        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USA30.IDX-USD/BID/2026/12/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
       ]
     },
     "usatechidxusd": {
@@ -67,7 +67,7 @@
       "last": "2026-11-23T12:05:00Z",
       "errors": [
         "2026-11:2026-11-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USATECH.IDX-USD/BID/2026/11/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available.",
-        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USATECH.IDX-USD/BID?from=1796083200000; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
+        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USATECH.IDX-USD/BID/2026/12/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
       ]
     },
     "eurusd": {
@@ -85,7 +85,7 @@
       "last": "2026-11-23T12:05:00Z",
       "errors": [
         "2026-11:2026-11-23:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/EUR-USD/BID/2026/11/23; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available.",
-        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/EUR-USD/BID?from=1796083200000; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
+        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/EUR-USD/BID/2026/12/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
       ]
     },
     "usa500idxusd": {
@@ -105,7 +105,7 @@
       "last": "2026-11-23T12:06:00Z",
       "errors": [
         "2026-11:2026-11-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USA500.IDX-USD/BID/2026/11/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available.",
-        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USA500.IDX-USD/BID?from=1796083200000; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
+        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/USA500.IDX-USD/BID/2026/12/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
       ]
     },
     "lightcmdusd": {
@@ -123,7 +123,7 @@
       "last": "2026-11-23T12:05:00Z",
       "errors": [
         "2026-11:2026-11-23:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/LIGHT.CMD-USD/BID/2026/11/23; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available.",
-        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/LIGHT.CMD-USD/BID?from=1796083200000; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
+        "2026-12:2026-12-01:Dukascopy refused access (HTTP 403) for https://jetta.dukascopy.com/v1/candles/minute/LIGHT.CMD-USD/BID/2026/12/1; WAF token recovery does not apply to a plain 403. Download stopped. Check that Dukascopy's historical data export page (https://www.dukascopy.com/swiss/english/marketwatch/historical/) works in a regular browser, and update dukascopy-node if a newer version is available."
       ]
     }
   },
